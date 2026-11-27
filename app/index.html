@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Black Friday Deal Radar — 20 checked deals, 27 Nov 2026</title>
+<meta name="description" content="A Black Friday and Cyber Monday deal finder: 20 real deals at Amazon, Best Buy and Walmart, each with its sale price, usual price, discount, store link, check time and an honest verdict on whether it is really a deal.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23ffb02e'/%3E%3Ctext x='16' y='23' font-size='18' font-weight='bold' text-anchor='middle' fill='%23241500'%3E%25%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-inner">
+    <p class="kicker">Black Friday &amp; Cyber Monday · 27–30 Nov 2026</p>
+    <h1>Black Friday Deal Radar</h1>
+    <p class="lede">Twenty real deals, found and price-checked today — not every sale is a bargain, so each one carries a verdict: new low, strong price, or routine deal, with the evidence behind it.</p>
+    <dl class="stats">
+      <div><dt>Deals checked</dt><dd id="stat-count">20</dd></div>
+      <div><dt>Biggest cut</dt><dd id="stat-best">−62%</dd></div>
+      <div><dt>Total you save</dt><dd id="stat-saved">$2,971</dd></div>
+      <div><dt>Prices checked</dt><dd>27 Nov 2026, 13:35 WIB</dd></div>
+    </dl>
+  </div>
+</header>
+
+<main>
+  <section class="controls" aria-label="Search and filter deals">
+    <label class="search-box">
+      <span class="visually-hidden">Search deals</span>
+      <input id="search" type="search" placeholder="Search a product, brand or store…" autocomplete="off">
+    </label>
+    <label>Category
+      <select id="category"></select>
+    </label>
+    <label>Store
+      <select id="store"></select>
+    </label>
+    <label>Min. discount
+      <select id="mindisc">
+        <option value="0">Any discount</option>
+        <option value="25">25% off or more</option>
+        <option value="40">40% off or more</option>
+        <option value="50">50% off or more</option>
+      </select>
+    </label>
+    <label>Sort by
+      <select id="sort">
+        <option value="off-desc">Biggest discount first</option>
+        <option value="saved-desc">Most dollars saved</option>
+        <option value="price-asc">Lowest sale price</option>
+        <option value="price-desc">Highest sale price</option>
+        <option value="name-asc">Name A–Z</option>
+      </select>
+    </label>
+  </section>
+
+  <p class="result-line" id="result-line" role="status"></p>
+  <section class="deal-grid" id="deal-grid" aria-live="polite"></section>
+  <p class="empty" id="empty" hidden>No deals match that search. Try a different word, or clear a filter.</p>
+</main>
+
+<footer>
+  <h2>How these deals were checked</h2>
+  <p>Every price on this page was read from a deals source that names the store — 9to5Toys, Popular Science, DealNews, Best Buy's own Black Friday release, Nintendo.com, and Walmart's Black Friday ad — and re-verified by the builder on <time datetime="2026-11-27T13:35:00+07:00">27 November 2026, 13:35 WIB</time>. Each card names its source and the date that source reported the price. Prices move during Black Friday Week, so check the store page before you buy; the store link on each card opens that store's listing for the product.</p>
+  <p>How the verdict works: <strong>New low</strong> means the lowest price the source has ever tracked for that product. <strong>Strong price</strong> means a deep cut, well below the usual price. <strong>Routine deal</strong> means a real discount, but a small one, or one the store runs often. A discount is only counted when the sale price and the usual price add up.</p>
+  <p class="fineprint">Black Friday Deal Radar is an independent deal finder. It is not affiliated with Amazon, Best Buy, Walmart, Nintendo, Apple, Sony, Dyson, Shark, LEGO or any other store or brand named here. Store names and product names belong to their owners. Sale runs 19–30 November 2026 at Amazon, 19–28 November at Best Buy and 23–29 November at Walmart; Cyber Monday is 30 November 2026.</p>
+</footer>
+</body>
+</html>
